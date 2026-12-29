@@ -1,8 +1,5 @@
 # KUTSAL EŞİK
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <p align="center">
   <img src="web/assets/banner.svg" alt="Kutsal Eşik Logo" width="120" onerror="this.style.display='none'" />
 </p>
